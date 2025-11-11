@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://officecalin25.ch/sitemap.xml
+
+# SEO directives
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Prevent indexing of backend folders
+Disallow: /scripts/
+Disallow: /css/
